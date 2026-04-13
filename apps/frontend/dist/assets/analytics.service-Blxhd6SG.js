@@ -1,0 +1,2 @@
+import{n as e}from"./auth.store-BorsA2NP.js";var t=new class{async getDashboardMetrics(){return(await e.get(`/analytics/dashboard`)).data}async getUserAnalytics(){return(await e.get(`/analytics/users`)).data}async getSystemMetrics(){return(await e.get(`/analytics/system`)).data}async getActivityLogs(t=100){return(await e.get(`/analytics/activity?limit=${t}`)).data}async getRecentActivity(t=20){return(await e.get(`/analytics/recent-activity?limit=${t}`)).data}};export{t};
+//# sourceMappingURL=analytics.service-Blxhd6SG.js.map

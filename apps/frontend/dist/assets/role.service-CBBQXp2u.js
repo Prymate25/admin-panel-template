@@ -1,0 +1,2 @@
+import{n as e}from"./auth.store-BorsA2NP.js";var t=new class{async getAllRoles(){return(await e.get(`/roles`)).data}async getRoleById(t){return(await e.get(`/roles/${t}`)).data}async createRole(t){return(await e.post(`/roles`,t)).data}async updateRole(t,n){return(await e.put(`/roles/${t}`,n)).data}async deleteRole(t){await e.delete(`/roles/${t}`)}async getAllPermissions(){return(await e.get(`/roles/permissions`)).data}async getPermissionsByRoleId(t){return(await e.get(`/roles/${t}/permissions`)).data}};export{t};
+//# sourceMappingURL=role.service-CBBQXp2u.js.map

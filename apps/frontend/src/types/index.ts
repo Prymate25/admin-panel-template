@@ -1,0 +1,68 @@
+export interface User {
+  id: string;
+  email: string;
+  firstName: string;
+  lastName: string;
+  roleId: string;
+  status: 'active' | 'inactive' | 'suspended';
+  lastLogin?: Date;
+  createdAt: Date;
+  updatedAt: Date;
+}
+
+export interface Role {
+  id: string;
+  name: string;
+  description: string;
+  permissions: string[];
+  createdAt: Date;
+  updatedAt: Date;
+}
+
+export interface Permission {
+  id: string;
+  name: string;
+  description: string;
+  resource: string;
+  action: string;
+}
+
+export interface AuthResponse {
+  token: string;
+  refreshToken: string;
+  user: User;
+}
+
+export interface PaginatedResponse<T> {
+  data: T[];
+  total: number;
+  page: number;
+  pageSize: number;
+  totalPages: number;
+}
+
+export interface AnalyticsData {
+  totalUsers: number;
+  activeUsers: number;
+  newUsersThisMonth: number;
+  userGrowth: Array<{ date: string; count: number }>;
+  usersByRole: Array<{ role: string; count: number }>;
+  registrationsBySource: Array<{ source: string; count: number }>;
+}
+
+export interface SystemMetrics {
+  uptime: number;
+  apiResponseTime: number;
+  errorRate: number;
+  databaseQueryTime: number;
+  timestamp: Date;
+}
+
+export interface ActivityLog {
+  id: string;
+  userId: string;
+  action: string;
+  resource: string;
+  timestamp: Date;
+  details?: Record<string, any>;
+}
